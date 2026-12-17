@@ -1,0 +1,18 @@
+{
+  "training_eval_group_intersection": 0,
+  "case_index_holdout_intersection": 0,
+  "main_sft": {
+    "fuzi": 2624,
+    "cail": 7880,
+    "disc": 3385,
+    "cases": 3127,
+    "summary": 2548,
+    "stard": 436
+  },
+  "grpo": {
+    "choice": 339,
+    "joint": 341,
+    "citation": 320
+  },
+  "source_groups": "335af9c7a3a9223d87bc983393ad33ded4f6407c96daac5a052db4c59fe061a5"
+}

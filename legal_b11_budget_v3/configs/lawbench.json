@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-16T10:15:08.836675+00:00",
+  "design": {
+    "scale": [
+      "4B",
+      "0.8B",
+      "27B"
+    ],
+    "seed": 7,
+    "methods": "ACDE",
+    "groups": [
+      "1-2",
+      "2-4",
+      "2-8",
+      "3-6"
+    ],
+    "split": "69c3d4e59a38f36cc3ec07881f715d89c82a3ab79b1c46a70c2a15fe91856c94",
+    "max_new": 96,
+    "rag": false,
+    "primary_lock": "486afb64692655b1863804a052741185ee084b9dba7585fa7b4719e188f37bf5",
+    "script": "82c7de5f812d9a30d2d40d55e4d3cbd57c6d850e3989841bee16623ba8abb13d",
+    "base_code": {
+      "config": "b4c0797187ab3f2ee125783820f6cdaa779d6f52a001b861be11de43c0c9e17f",
+      "data": {
+        "encoded.json": "75413df1bfbdc7525ab8f5d17b1486e43500303dce703415cf9c037e3fdac654",
+        "audit.json": "4288b98a922671746a014d5f13f70414b938f3bf9cf389399d422f07af94ef79",
+        "weights.json": "38ad07f4306f23c3066c66dc61cce4ca833b6ef3640b52e7357c15930a8ce765",
+        "history.json": "0d59d91862bd8589079abf0077d28f4a7911b44faf8780bcd2318e210882985a"
+      },
+      "code": {
+        "common.py": "bb9faad2d2557efb88553adf67df43242a4032cde791746dcacd16e34e64a1c4",
+        "state.py": "07c685c5c3a712a3db6e7f0a8ebea7aa1f5086533be0b3a11101bc3fca352c72",
+        "net.py": "3246c582278a4b1879b9475a9d95d1487c2426fb3ad836efc467256d35339227",
+        "train.py": "1684884dd0806763a8a39bfc07485266c8f0b055d57b8e237b961a011aca9fff",
+        "reward.py": "0142322f1e1075d97f99deebf88541fd41ecf07e8d87d8436c285a7b765f6371",
+        "citation_v2.py": "d6f156413acb2e6053aee65d138f8250e579b4999823209ec2f8d8c3f989d003",
+        "eval_citation.py": "5fa61a99b7c1a6a96abaade4c4228deb74f879956526082da16ee1dc5b64a98e",
+        "infer.py": "d3610a73c191c59e2f7937202756aa31e5949c188bb0da77f75193c395abfd2f",
+        "metrics.py": "8db7399a733835d9e56ff9695f5d39d811c65147a7b063ecf36b6089d4c1f9cb",
+        "worker.py": "62e9ba4a041558702b7d38710b5380489c4c2021beefad4112a7b7684efeaea3"
+      },
+      "aliases": "2be67ba9d98ca32c7193cb13a9384c84d6470552ce7e7ee27c61825160f231df"
+    },
+    "analysis": "Exploratory follow-up after P1. No new selection. V2 matching unique option or subject. All 4 tasks, 75 each. Paired differences C-A, D-C, E-C, 10000 bootstrap draws by task, seed 7, unadjusted.",
+    "use": "All A/C/D/E official endpoints. No training, closed, greedy, identical prompts. Prior V2 evaluation may have been seen."
+  }
+}

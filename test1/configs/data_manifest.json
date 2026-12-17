@@ -1,0 +1,37 @@
+{
+  "files": {
+    "documents": {
+      "n": 228,
+      "sha256": "5ae1051fb4d6497e0a8ad6146f287daf127af9e0322c977c0a7243286c34e7cb"
+    },
+    "train": {
+      "n": 180,
+      "sha256": "044d7186de415a9e173b68420df26f03b6a79f4daf5706910be6b26de8078b3e"
+    },
+    "val": {
+      "n": 24,
+      "sha256": "4db226b3a498b4314ca8a678cef2f0b1cf7111af8f41c4312b30ebec1e89fd6d"
+    },
+    "test": {
+      "n": 48,
+      "sha256": "4a1510b79d5b24b33fa87365092ea26af5acaf20779c9d21f4b785832715c5a7"
+    },
+    "cpt": {
+      "n": 180,
+      "sha256": "e79b25f4aae93b64ff2c8322eddc98e5283d11c35efe7f2948e4f08c65123431"
+    },
+    "dpo": {
+      "n": 180,
+      "sha256": "549b9c2709ab1f1122668b6ae5909e09a1f8a129d455fc6cd1aa5e4c1e0d07d7"
+    }
+  },
+  "filters": {
+    "same_title_family": 130,
+    "other_status": 7235,
+    "missing_or_long": 5301,
+    "near_duplicate_article": 244,
+    "pii_or_missing_article": 38
+  },
+  "source_rows": 22552,
+  "families": 9886
+}

@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-17T07:11:43.799411+00:00",
+  "completed_runs": 27,
+  "incomplete": [
+    [
+      "checkpoints/test3/grpo/aa8648116faea52d",
+      2
+    ]
+  ],
+  "partial": [
+    {
+      "scale": "test3",
+      "stage": "cpt_sft",
+      "condition": "laws_cases",
+      "status": "partial",
+      "n": 1016,
+      "expected": 2301,
+      "path": "results/test/test3/cpt_sft/laws_cases/ef25d165c8d4b0aa/predictions.jsonl",
+      "sha256": ""
+    }
+  ],
+  "fixed_groups": 26,
+  "free_groups": 11,
+  "total_free_groups": 78,
+  "free_metrics": 451,
+  "metrics_cross_checked": 451
+}

@@ -1,0 +1,7 @@
+﻿method,source,task,pool,accepted,excluded,prompt_tokens,answer_tokens_both,samples
+DPO,cail,近邻错误刑法条号,1830,1809,21,631947,104566,
+DPO,cases,citation,170,169,1,100449,3200,
+GRPO,cail,choice,339,337,2,127688,,1348
+GRPO,cail,joint,341,338,3,113734,,1352
+GRPO,cases,citation,244,237,7,164666,,948
+GRPO,stard,citation,76,76,0,6491,,304

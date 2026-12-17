@@ -1,0 +1,14 @@
+url,revision,source_note
+https://huggingface.co/datasets/ShengbinYue/DISC-Law-SFT,fb12cf02809a85724f7e36977529b1d4b5f9f920,Apache-2.0
+https://huggingface.co/datasets/twang2218/chinese-law-and-regulations,58db8b54863b7ed60cc0a23be362a5a57f48c6e9,Apache-2.0
+https://raw.githubusercontent.com/FudanDISC/DISC-LawLLM/main/LICENSE,,Apache-2.0
+https://huggingface.co/datasets/polinaeterna/cail2018,b215fb785407b96bee3a1d157e5ea5ea659f0d72,官方项目公开研究数据，要求引用论文；镜像未声明单独许可
+https://cail.oss-cn-qingdao.aliyuncs.com/CAIL2018_ALL_DATA.zip,EF3EB1C9600502E5D115540CAADC69B8-9615,官方项目公开研究数据，要求引用两篇论文
+https://huggingface.co/datasets/SDUIRLab/fuzi-mingcha-v1_0-data,3dd37a51cefd84a9ce4bef89282e36ba6161d9fe,Apache-2.0；按子来源核验
+https://zenodo.org/records/11057826,zenodo-11057826-v1,CC BY 4.0
+https://github.com/open-compass/LawBench,e30981bb3ff54c41571f222e0b23e92d27375388,依仓库及子来源条款，本地只评测
+https://huggingface.co/datasets/haonan-li/cmmlu,efcc940752ea4a1ea94d2727f11f83858d64fc8e,作者 README 正文 CC BY-NC-SA 4.0
+https://huggingface.co/datasets/wgqq/legalagent-corpus-snapshot,e625d80181a8fa006e8c474aa57ef1e24a572dc4,保留源使用范围标记，仅本地研究
+https://flk.npc.gov.cn/,用户本地导出 2026-12-10,公开法源补充，本地研究
+https://flk.npc.gov.cn/,NPC 2026-12-09 local snapshot,公开法源补充，本地研究
+https://github.com/oneal2000/STARD,1b9b61fbc21e634f57d1215b03dc2ca46c3cae76,MIT

@@ -1,0 +1,15 @@
+{
+  "seed": 7,
+  "input": 22552,
+  "counts": {
+    "train": 21984,
+    "historical_holdout": 69,
+    "dev": 224,
+    "test": 220
+  },
+  "eligible_groups": 17469,
+  "duplicates": 55,
+  "near_group_links": 76,
+  "excluded_historical_groups": 48,
+  "history": "历史暴露未知"
+}

@@ -1,0 +1,27 @@
+{
+  "seed": 12091,
+  "seconds_per_half": 30,
+  "max_length": 512,
+  "max_new_tokens": 40,
+  "rank": 8,
+  "alpha": 16,
+  "lr": 0.0001,
+  "beta": 0.1,
+  "validation": [
+    12,
+    6,
+    6
+  ],
+  "test": [
+    32,
+    12,
+    12
+  ],
+  "tie_order": [
+    "sft",
+    "cpt_sft",
+    "dpo"
+  ],
+  "rag_top_k": 3,
+  "eval_batch_size": 4
+}

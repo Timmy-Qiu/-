@@ -1,0 +1,7 @@
+{
+  "seed": 7103, "gpu_hours_per_chain": 0.5, "seconds_per_stage": 780,
+  "steps": 12, "accumulation": 2, "lr": 0.0001, "dpo_beta": 0.1,
+  "rank": 8, "alpha": 16, "length": 512, "max_new_tokens": 64,
+  "top_k": 2, "selection": "macro exact match across domain, unknown, general; tie order sft,cpt_sft,dpo",
+  "oom_order": ["microbatch already 1", "shorten to 384 then 256 tokens across methods; restart matched runs", "reduce rank to 4 for all runs"]
+}

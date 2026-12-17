@@ -1,0 +1,11 @@
+﻿source,subset,pool,accepted,excluded,sequence_tokens,targets
+cail,-,7880,7813,67,2980246,226385
+cases,-,3127,2755,372,3049103,1416010
+disc,pair,2026,2025,1,505894,324809
+disc,triplet,1359,1359,0,907940,223523
+fuzi,lawgpt4analyse_v2,499,499,0,183407,136151
+fuzi,lawgpt4answer_v2,639,639,0,237063,57185
+fuzi,lawgpt4fatiao_v2,222,222,0,61669,40336
+fuzi,zh_law_instruction_v2,1264,1264,0,212877,131692
+stard,-,436,436,0,41231,3665
+summary,-,2548,1827,721,2668652,277197

@@ -1,0 +1,67 @@
+# 实验状态
+
+更新时间 2026-12-17T07:11:05+00:00。全部数量来自当前工作区。
+
+本地 Word 共 84 份可解析正文，补充索引收录 82 份。
+
+正式 SFT 混合池共 20000 条。案件测试组 1115 个，训练与留出分组交集 0。
+
+| 尺度 | 正式阶段 | 配方 | 种子 | 状态 | 最近步 / 计划步 | 运行目录 |
+|---|---|---|---:|---|---|---|
+| test2 | cpt |  | 42 | DONE | 153 / 153 | [检查点和日志](checkpoints/test2/cpt/da5e62965dc4f12c) |
+| test2 | cpt |  | 17 | DONE | 153 / 153 | [检查点和日志](checkpoints/test2/cpt/84a1e2ca17b23eb8) |
+| test2 | cpt |  | 7 | DONE | 153 / 153 | [检查点和日志](checkpoints/test2/cpt/64d4e9d06c967c23) |
+| test2 | sft | mix500 | 7 | DONE | 32 / 32 | [检查点和日志](checkpoints/test2/sft/cc54a052ed046595) |
+| test2 | sft | mix20k | 17 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test2/sft/7a18eb5703173ae8) |
+| test2 | sft | mix2k | 7 | DONE | 125 / 125 | [检查点和日志](checkpoints/test2/sft/d6fdd0acf40e98f5) |
+| test2 | sft | mix20k | 42 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test2/sft/c099b7e2f3078847) |
+| test2 | sft | mix20k | 7 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test2/sft/7dec5814b9362833) |
+| test2 | cpt_sft | mix20k | 17 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test2/cpt_sft/bb26b9fa0f26bcb8) |
+| test2 | cpt_sft | mix20k | 7 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test2/cpt_sft/34134a5c2bcf32ec) |
+| test2 | cpt_sft | mix20k | 42 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test2/cpt_sft/21dde1b68ae16def) |
+| test2 | dpo |  | 7 | DONE | 124 / 124 | [检查点和日志](checkpoints/test2/dpo/eaa71e1892a785bc) |
+| test2 | grpo |  | 7 | DONE | 247 / 247 | [检查点和日志](checkpoints/test2/grpo/9eed984d024625eb) |
+| test2 | dpo_grpo |  | 7 | DONE | 247 / 247 | [检查点和日志](checkpoints/test2/dpo_grpo/1335d90d2fd56b34) |
+| test2 | sft_grpo |  | 7 | DONE | 247 / 247 | [检查点和日志](checkpoints/test2/sft_grpo/08ef8e823c87017c) |
+| test2 | disc_sft | disc500 | 7 | DONE | 32 / 32 | [检查点和日志](checkpoints/test2/disc_sft/016a73c45dc3257f) |
+| test2 | disc_sft | disc2k | 7 | DONE | 125 / 125 | [检查点和日志](checkpoints/test2/disc_sft/6d86a932ba462033) |
+| test3 | cpt |  | 7 | DONE | 153 / 153 | [检查点和日志](checkpoints/test3/cpt/37596cfb5064759c) |
+| test3 | sft | mix20k | 7 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test3/sft/16714cdb6cfa01a0) |
+| test3 | cpt_sft | mix20k | 7 | DONE | 1178 / 1178 | [检查点和日志](checkpoints/test3/cpt_sft/4e81e97f8a6e7d9b) |
+| test3 | dpo |  | 7 | DONE | 124 / 124 | [检查点和日志](checkpoints/test3/dpo/f44dff14843e86b7) |
+| test3 | grpo |  | 7 | DONE | 247 / 247 | [检查点和日志](checkpoints/test3/grpo/808f7b89240c624a) |
+| test3 | grpo |  | 7 | PENDING | 2 / 247 | [检查点和日志](checkpoints/test3/grpo/aa8648116faea52d) |
+| test3 | dpo_grpo |  | 7 | DONE | 247 / 247 | [检查点和日志](checkpoints/test3/dpo_grpo/9478141bdd67c5a2) |
+| test3 | sft_grpo |  | 7 | DONE | 247 / 247 | [检查点和日志](checkpoints/test3/sft_grpo/88b659d5395aa3c7) |
+| test3 | disc_sft | disc2k | 7 | DONE | 125 / 125 | [检查点和日志](checkpoints/test3/disc_sft/cb090cc3efebbccb) |
+| test3 | disc_sft | disc500 | 7 | DONE | 32 / 32 | [检查点和日志](checkpoints/test3/disc_sft/f282d2ec2a6f7731) |
+
+共享卡空闲显存（MiB）GPU 0 为 56,459，GPU 1 为 44,791，GPU 2 为 55,866。新 GPU 作业的启动门槛为 61,440 MiB。
+当前新 GPU 作业等待可用显存，已启动的训练按原检查点继续。
+
+BGE-M3 laws 已编码 605,625 / 605,625 个片段。详见[编码日志](logs/dense_laws.log)。
+
+BGE-M3 laws_cases 已编码 609,659 / 609,659 个片段。详见[编码日志](logs/dense_laws_cases.log)。
+
+扩展 CPT test2 · DONE · 2260/2260 步，累计有效 token 74,010,588。[检查点](branches/cpt_full/checkpoints/test2/cpt/130b280e69fcc647)
+
+## 正式评测
+
+[已锁定矩阵](configs/final_lock.json)中有 26 个模型配置，每种检索条件 2,301 题。按完整预测文件的完成记录计，自由生成已完成 11/78 组，固定候选已完成 26/26 组。
+
+[逐来源耗时与预算](reports/eval_budget.md)
+
+test3 / cpt_sft / laws_cases 已写入 1016/2301 题。
+
+| 语料 | CPU 独立检索题数 | 正式评测已缓存题数 | 正式检索状态 |
+|---|---:|---:|---|
+| laws | 150/150 | 2301/2301 | DONE |
+| laws_cases | 150/150 | 2301/2301 | DONE |
+
+[正式检索日志](logs/pipeline-test2-7-retrieval-test.log) · [CPU 检索日志](logs/locked_rank_cpu.log) · [扩展 CPT 日志](logs/test2-full-cpt.log) · [恢复命令](reports/reproduce.md)
+
+其余阶段见[验收记录](reports/acceptance.json)。
+
+[新增法规与检索对照](reports/word_source_zh.md) · [开发集开闭卷实测](reports/word_dev_zh.md) · [完整法规及案例库重排](reports/rerank_dev_zh.md) · [运行记录](runlog.md) · [离线仪表盘](reports/dashboard.html)
+
+当前项目 tmux 会话为 b11_dashboard, b11_endpoints, b11_status_v2。

@@ -1,0 +1,4 @@
+index, name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]
+0, NVIDIA RTX 6000D, 615.71.09, 85651 MiB, 20744 MiB, 64390 MiB, 10 %
+1, NVIDIA RTX 6000D, 615.71.09, 85651 MiB, 30918 MiB, 54217 MiB, 2 %
+2, NVIDIA RTX 6000D, 615.71.09, 85651 MiB, 27832 MiB, 57302 MiB, 18 %

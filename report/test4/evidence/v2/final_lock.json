@@ -1,0 +1,201 @@
+{
+  "fixed_corpus_hash": "67cebefcf7428f4a00a6cdbf5aaf6a9fb49a87a75f9a8dc7690f949263befe83",
+  "combinations": [
+    [
+      "test2",
+      "base",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "cpt",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "sft",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "cpt_sft",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "dpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "grpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "dpo_grpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "sft_grpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "disc500",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "disc2k",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "mix500",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "sft@17",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "cpt_sft@17",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "sft@42",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test2",
+      "cpt_sft@42",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "base",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "sft",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "cpt_sft",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "cpt",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "dpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "grpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "dpo_grpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "sft_grpo",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "disc500",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test3",
+      "disc2k",
+      "closed,laws,laws_cases"
+    ],
+    [
+      "test1",
+      "base",
+      "closed,laws,laws_cases"
+    ]
+  ],
+  "absent": [
+    [
+      "test2",
+      "mix2k"
+    ]
+  ],
+  "model_hashes": {
+    "test2/base": "af77fcd02a36dec45ac36ac39230e8c5449b07484201fad0dba5145edb33bb8a",
+    "test2/cpt": "e01dc687ead21fce28c1aeb0d4446db1a4bd004a2cc2f3d94b96eff3a48cf924",
+    "test2/sft": "d713febf57a94bbbe5da9eb373d7feac597636800c2240b148b14b165725e396",
+    "test2/cpt_sft": "7f006f97cf4384e5ea09002da761a6292ddef5317e8c86354baa8ee2f7b5def1",
+    "test2/dpo": "0c7449281651d384cde3473f335712f541cf6106e1eb0579664c1324943fec7b",
+    "test2/grpo": "4ea0d745019e4577c11cdf5a68c8fc1cd3f90880355f9e6e38c6755461c45840",
+    "test2/dpo_grpo": "554255c5e54e0042d29473300781c8924a7d46ee2a42a7c5b588aac2f765e784",
+    "test2/sft_grpo": "c9fa6183f3ec96333e6a07c4f51c32b11166c3dd2c57e5926fb86c91b7c53bdd",
+    "test2/disc500": "01a32ed2506ded3807e6639cfdc67b7cf37227c58ac0b84ced9ece72ffb78bdb",
+    "test2/disc2k": "3c60c820785e374702eab0c86e2b951cf17ddae89d2e276ba9727eb4c1a7d974",
+    "test2/mix500": "2d63eb9f932e280e94f91619091b2ffa6d4dcb1dd395502ee008662a65d607bd",
+    "test2/sft@17": "f65332d39a6d17ce618e8b09951c8f911057c8812b07527650cffb0522f57d42",
+    "test2/cpt_sft@17": "cc38e279c20f02b309d7f218c0410067d4f59b8ac848c19d6004e06a055e4edc",
+    "test2/sft@42": "7b894352445f9bf274d2f6047fb390dd1d67ffd03e00ec80e31f41e30b081be5",
+    "test2/cpt_sft@42": "066b0a9721e90a9c68a8670f32699257fb3c1c9442b18359f7654eea478b8b91",
+    "test3/base": "799613d4a0d0878039b691a17c862d093b6f2cccd91b0c984692be62a53136ca",
+    "test3/sft": "54f21dc3d3f41fd31c26d9b9f7ae7163b06ff6a609ed55521d5bdde08593dafb",
+    "test3/cpt_sft": "d75fedf4952bcc2fd0323bf16c78dfba47e0f25f9e8c0090155c72a7a4e15583",
+    "test3/cpt": "b31802bbe5c277553ac247035ab2733e574ba1e9b2ac7789fe73bf67e562c0f0",
+    "test3/dpo": "a12328741f2157389704d238a383cb0a372054e99beac1a29bccca53cfd170ee",
+    "test3/grpo": "12c986e7461cb3d9b821007e50117eaf239b104a2be6663005bdfd39d5af8eff",
+    "test3/dpo_grpo": "2ac14388686c76093c59c711a24a141d207e2647d7c08c21e31f450a652b417d",
+    "test3/sft_grpo": "6b3b15e9020fa12b5f4e4cd21b03e7c779aff6e70c168a2793eacc5f3d90da11",
+    "test3/disc500": "4cce96ff21215864295cca912acba5e7df536bd8015bc2d15ff622231ab62f9d",
+    "test3/disc2k": "f323cce4dfd1df335be4af3e6763758704a468668b356f17f1e5c920cb930a4d",
+    "test1/base": "42aff08a75ecb65e2de4942f14ebd86d057f3e33d2e72544ed80e4e006681b7f"
+  },
+  "input_hash": "2e9c0086ac4ad74d92fd219214c863120f391414d00807a11a5652712f973c00",
+  "gold_hash": "9ed275055124727d1528adb37be586351a4c9000e5990f75354ee3be543069af",
+  "matrix_hash": "c5b293ec0c5d849d42b68151eec1ca763192ef6fdc28b6d5d8f82afb8b4d0e68",
+  "freeze_hash": "88e03fb115446b29fa829e1375ba67aec803e824468f388262c13e3712fd8eec",
+  "retriever_selection_hash": "3cef2acb23cd3eb72b9abd60aac8142f6a4434ab3ef99d0bc4a068499e039379",
+  "code": {
+    "generate.py": "af237a32ed74c7a07eba519a618fa4e96b85ce252a2126b3bd7d2983ab66fdfa",
+    "retrieve.py": "c95910550be0e469f6f7df02501bc44d84fcd6342bd1035bf1b804b30a019dee",
+    "retrieval_eval.py": "56ebdcb0945602aa51a393fe790aadf9e4062cdabdf3a4c73bb7a9509678b2ab",
+    "dense.py": "c0751f860f2548905fcd2db6396a404bb1c510be8e01e35fbbbdba1a67b1048c",
+    "score.py": "11c3daf947268129f796dd2869099624747e996ae041eb585cce6bf9fae68dbf",
+    "macro.py": "ec57978e2a1905cff77b58082f386b8e7a9c15e2d3ebe2fc167d7e719e9d7d0a",
+    "eval_citation.py": "5fa61a99b7c1a6a96abaade4c4228deb74f879956526082da16ee1dc5b64a98e",
+    "citation_v2.py": "d6f156413acb2e6053aee65d138f8250e579b4999823209ec2f8d8c3f989d003",
+    "reward.py": "0142322f1e1075d97f99deebf88541fd41ecf07e8d87d8436c285a7b765f6371",
+    "prepare.py": "db2e56a47bcf3cded50e0b1aeebd33cd67c52ce2a0f7dddab63e11054e6eda7e",
+    "prediction_resume.py": "d15d89836865e8228f976a0839235a8fa3a5454361fc739ea96bda1f89beec0b",
+    "locked_outputs.py": "e0fc659a4424bd769be13032eec2e292cbeb288db10be07a18aad0d7ee1b1abb",
+    "visible_citations.py": "b4e1eec0db15adbf775111035f80e1f4a61c2c94f42cd5257eb672eb985fabb1",
+    "fixed_panel.py": "3ab3674b358044665a16f70744245c471c84b742e6f75ca99ab0e51f09711bc6",
+    "fixed_generate.py": "93a71f41d0dddd27e643a2e3df5d2fe01c0c5b6e8764b5534c59de0133c87fae"
+  },
+  "alias_hash": "2be67ba9d98ca32c7193cb13a9384c84d6470552ce7e7ee27c61825160f231df",
+  "counts": {
+    "stard": 150,
+    "cases": 1115,
+    "cail": 300,
+    "summary": 100,
+    "LawBench": 300,
+    "CMMLU": 300,
+    "unanswerable": 36
+  }
+}

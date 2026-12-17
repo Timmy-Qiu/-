@@ -1,0 +1,179 @@
+{
+  "status": "PENDING",
+  "checks": {
+    "locked_base_weights": {
+      "status": "DONE"
+    },
+    "word_import": {
+      "status": "DONE"
+    },
+    "official_cail": {
+      "status": "DONE"
+    },
+    "split_hashes": {
+      "status": "DONE"
+    },
+    "group_leakage": {
+      "status": "DONE"
+    },
+    "historical_results": {
+      "status": "DONE"
+    },
+    "case_index_lineage": {
+      "status": "DONE"
+    },
+    "supervision_mask": {
+      "status": "DONE"
+    },
+    "results/ppl/test2/base.json": {
+      "status": "DONE"
+    },
+    "results/ppl/test2/cpt.json": {
+      "status": "DONE"
+    },
+    "results/ppl/test3/base.json": {
+      "status": "DONE"
+    },
+    "results/ppl/test3/cpt.json": {
+      "status": "DONE"
+    },
+    "dashboard_browser": {
+      "status": "DONE"
+    },
+    "test2/cpt": {
+      "status": "DONE"
+    },
+    "test2/sft": {
+      "status": "DONE"
+    },
+    "test2/cpt_sft": {
+      "status": "DONE"
+    },
+    "test2/dpo": {
+      "status": "DONE"
+    },
+    "test2/grpo": {
+      "status": "DONE"
+    },
+    "test2/dpo_grpo": {
+      "status": "DONE"
+    },
+    "test2/sft_grpo": {
+      "status": "DONE"
+    },
+    "test2/disc_sft": {
+      "status": "DONE"
+    },
+    "test3/cpt": {
+      "status": "DONE"
+    },
+    "test3/sft": {
+      "status": "DONE"
+    },
+    "test3/cpt_sft": {
+      "status": "DONE"
+    },
+    "test3/dpo": {
+      "status": "DONE"
+    },
+    "test3/grpo": {
+      "status": "DONE"
+    },
+    "test3/dpo_grpo": {
+      "status": "DONE"
+    },
+    "test3/sft_grpo": {
+      "status": "DONE"
+    },
+    "test3/disc_sft": {
+      "status": "DONE"
+    },
+    "runlog.md": {
+      "status": "DONE"
+    },
+    "results/citation_errors.csv": {
+      "status": "PENDING"
+    },
+    "results/predictions.jsonl": {
+      "status": "PENDING"
+    },
+    "results/retrieval.jsonl": {
+      "status": "PENDING"
+    },
+    "results/training_seed_summary.csv": {
+      "status": "PENDING"
+    },
+    "manifests/rag_freeze.json": {
+      "status": "DONE"
+    },
+    "manifests/dense_laws.json": {
+      "status": "DONE"
+    },
+    "manifests/dense_laws_cases.json": {
+      "status": "DONE"
+    },
+    "results/retriever_selection.json": {
+      "status": "DONE"
+    },
+    "configs/final_lock.json": {
+      "status": "DONE"
+    },
+    "results/metrics.csv": {
+      "status": "PENDING"
+    },
+    "results/paired_delta.csv": {
+      "status": "PENDING"
+    },
+    "results/cost.csv": {
+      "status": "PENDING"
+    },
+    "reports/human_review_status.md": {
+      "status": "PENDING"
+    },
+    "reports/reproduce.md": {
+      "status": "DONE"
+    },
+    "reports/final_report_zh.md": {
+      "status": "PENDING"
+    },
+    "reports/poster_summary_zh.md": {
+      "status": "PENDING"
+    },
+    "reports/cleanroom.json": {
+      "status": "DONE"
+    },
+    "reports/shareable.tar.gz": {
+      "status": "PENDING"
+    },
+    "figure/01_all_sources": {
+      "status": "DONE"
+    },
+    "figure/02_training": {
+      "status": "DONE"
+    },
+    "figure/03_final_conditions": {
+      "status": "PENDING"
+    },
+    "figure/04_final_retrieval": {
+      "status": "DONE"
+    },
+    "figure/05_final_paired": {
+      "status": "PENDING"
+    },
+    "figure/06_final_citation_errors": {
+      "status": "PENDING"
+    },
+    "figure/07_general_and_legal": {
+      "status": "PENDING"
+    },
+    "figure/08_final_cost": {
+      "status": "PENDING"
+    },
+    "figure/09_poster": {
+      "status": "PENDING"
+    },
+    "originals_after": {
+      "status": "DONE"
+    }
+  }
+}

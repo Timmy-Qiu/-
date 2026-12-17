@@ -1,0 +1,32 @@
+data_split_seed: 7
+initial_training_seed: 7
+additional_training_seeds: [17, 42]
+dev_retrieval_methods: [bm25, dense, hybrid, rerank]
+retrieval_selection: maximize_dev_recall_at_3
+retrieval_k: 3
+decode: greedy
+thinking: false
+context_limit: 4096
+max_output:
+  citation: 96
+  classification: 96
+  cail: 256
+  cases: 768
+  summary: 768
+priority:
+  test2: [base, cpt, sft, cpt_sft, dpo, grpo, dpo_grpo, sft_grpo]
+  test3: [base, sft, cpt_sft, cpt, dpo, grpo, dpo_grpo, sft_grpo]
+  test1: [base]
+conditions: [closed, laws, laws_cases]
+test_sampling:
+  stard: all
+  cases: all
+  cail: 300
+  summary: 100
+  LawBench: 300
+  CMMLU: 300
+  unanswerable: all
+
+optional_before_test_lock:
+  test2: [disc500, disc2k, mix500, mix2k, sft@17, cpt_sft@17, sft@42, cpt_sft@42]
+  test3: [disc500, disc2k]

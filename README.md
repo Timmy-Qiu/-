@@ -35,3 +35,7 @@ V3 主实验在同一组 150 道 STARD 题上统计严格法条命中数。每�
 在仓库根目录运行 `python3 verify.py` 即可从 CSV 复算训练阶段数、更新步数、用时和上表命中数。只需 Python 3 标准库，无需 GPU。可进一步查看 [V2 训练记录](report/test4/evidence/v2/complete_training.csv)、[V3 训练记录](report/test4/evidence/v3/stages.csv) 和[作业计时](report/test4/evidence/jobs.csv)。
 
 仓库保留实验代码、配置、数据来源、汇总指标及报告。受限题面、原文、逐条预测、权重、索引和缓存未随仓库分发。报告中标为“原工作区”的材料仅在本地保留。完整重训及逐条复核需要另行取得对应数据与模型，恢复脚本所用的本地路径和环境。可参考 [V3 依赖记录](report/test3_b11_budget/requirements.txt)。
+
+## 课程致谢
+
+感谢香港中文大学（深圳）2026 年秋季学期 CSC5051《自然语言处理》的授课教师和助教团队。本项目选自课程的 [B11 垂直模型课题](https://nlp-course-cuhksz.github.io/final-project.html?lang=zh-CN#B11)。[期末项目研究指南](https://nlp-course-cuhksz.github.io/final-project.html?lang=zh-CN#playbook)对公平比较和保留负面结果的建议，帮助我在相同的 GPU 时间预算下比较训练路线，也促使我进一步分析检索为何能提高 0.8B 模型的法条命中率，却降低了 27B 模型的命中率。

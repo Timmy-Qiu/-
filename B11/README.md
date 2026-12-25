@@ -1,5 +1,9 @@
 # One GPU Hour for Chinese Statute Citation
 
+**How should we spend one GPU hour on Chinese statute citation, and when does retrieval help?** On 150 STARD questions, adding the same three passages changed the number of correct citations by **+31, +3 and −25** for the 0.8B, 4B and 27B base models. All six adjusted intervals for reallocating ten minutes of supervised training included zero. The panel had been used in earlier experiments.
+
+Run `python3 verify.py` from this directory to print the main table and check the archived outcomes. The repository root contains earlier experiments. If you downloaded the supplement, run the same command from its extracted root.
+
 Reproduction material for [CUHK-Shenzhen NLP, Fall 2026, B11](https://nlp-course-cuhksz.github.io/final-project.html#B11). Start with [the 21-row comparison](STAGE_RESULTS.csv). All rows use seed 7 and the same 150 legal questions, 300 general controls and 36 missing-fact controls. The follow-up and validation folders use other protocols.
 
 ## Reproduce the paper

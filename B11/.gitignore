@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache/
+logs/
+checkpoints/
+private/
+data/
+*.jsonl
+*.safetensors
+*.pt
+*.sqlite
+*.npz
+*.npy
+.env

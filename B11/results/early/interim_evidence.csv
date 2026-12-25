@@ -1,0 +1,9 @@
+scale,stage,condition,source,n,absent_correct,absent_miss,truncated_correct,truncated_miss,visible_correct,visible_miss
+test2,base,laws,stard,150,0,98,0,0,35,17
+test2,base,laws,cases,1038,107,823,0,0,88,20
+test2,base,laws_cases,stard,150,0,89,0,0,30,31
+test2,base,laws_cases,cases,1038,42,721,0,0,138,137
+test3,sft,laws,stard,150,2,96,0,0,45,7
+test3,sft,laws,cases,1038,169,761,0,0,70,38
+test3,sft,laws_cases,stard,150,2,87,0,0,50,11
+test3,sft,laws_cases,cases,1038,96,667,0,0,191,84

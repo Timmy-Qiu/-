@@ -1,0 +1,8 @@
+{
+  "generated": 706,
+  "accepted": 697,
+  "model": "4B base",
+  "seconds": 31.97375391703099,
+  "hash": "ea06d0df18cc2d0f115202f1f2e5911bd1d853d7c95a2d5654eed77a438893b5",
+  "selection": "conditional ID sampling without replacement, temperature 2"
+}

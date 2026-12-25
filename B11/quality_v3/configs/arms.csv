@@ -1,0 +1,9 @@
+line,scale,arms,seeds,rule
+replay,0.8B 4B,interrupt reload,7,3 steps
+history,4B 27B,base direct safe 4B-contrast 27B-clean,"7,42,2026 as available","fixed, separate inherited corpus"
+quality,4B,D1 half D2 random_equal rotate single set expanded ordered hard full noground noleco nosafe nogeneral,7 then 42 2026,quarter patience 4+4
+quality,27B,single set best2 removals r16,7 42 2026,independent verification
+budget,4B,A B M C P D E F C+R D+R E+R,7 42 2026,"D2 direct + safety, M3000 C600 P600 D3000 E600 DPO"
+dose,4B,0 65536 500000 all,7,fixed downstream
+retrieval,4B 27B,lex dense rrf prior frozen single mean set retain k1 k3 k8 retry permute,7 42 2026,fixed candidates for paired arms
+robust,4B 27B,stress transfer raw rules,7 42 2026,paired

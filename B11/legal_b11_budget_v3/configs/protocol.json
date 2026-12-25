@@ -1,0 +1,63 @@
+{
+  "version": "v3.2",
+  "priority": [
+    "4B",
+    "0.8B",
+    "27B"
+  ],
+  "seed": 7,
+  "order": [
+    "M",
+    "C",
+    "P",
+    "D",
+    "E"
+  ],
+  "budgets": {
+    "M": 3000,
+    "C": 600,
+    "P": 600,
+    "D": 3000,
+    "E": 600,
+    "X5": 3000,
+    "X74": 3000,
+    "Mix": 3600
+  },
+  "parents": {
+    "M": "base",
+    "C": "M",
+    "P": "base",
+    "D": "P",
+    "E": "M",
+    "X5": "V2-5M-last",
+    "X74": "V2-74M-last",
+    "Mix": "base"
+  },
+  "device": "single RTX 6000D, UUID flock with immediate recheck. User authorized stage-specific thresholds before first GPU job. Prefer less loaded eligible device, one job. Use largest feasible smoke first. Thresholds in MiB, order LM/GRPO/inference.",
+  "recipe": "NF4 double BF16, language q/v LoRA 8/16/0.05, max 2048, microbatch 1, target-weighted LM accumulation 16. Clip norm 1.",
+  "order_rule": "V2 stream in original order, cycle from index 0 after last row, no drop. Same data across seeds, change optimization and sampling RNG. M and D same start. C continues M cursor, AdamW, RNG and elapsed schedule. P = CPT only. D resets optimizer, RNG and cursor. E starts from M with new optimizer and frozen reference M.",
+  "lr": "AdamW, linear 3% warm-up (initial multiplier floor 0.1), then cosine. Step start elapsed. SFT 5e-5 over 3600s, CPT 1e-4 and GRPO 5e-6 over 600s. Weight decay .01 LM, 0 GRPO.",
+  "grpo": "4 prompts x 4 samples, temperature .8, no top-k/p, 96 max, EOS included. Population SD + 1e-4. V2 rewards. One on-policy update, old=detached logits, eval mode for policy and reference, clip .8-1.2, KL .04.",
+  "timing": "Monotonic synchronized before batch selection and after optimizer. No load, separate warmup, validation or save. One last attempt allowed if remaining >=0.85 median of last five steps. Reject overshoot, keep prior whole step. Never spend unused time on next stage. Flag >72 s chain shortfall.",
+  "eval": "All fresh generations after dev selection. V2 text prompts, thinking off, greedy one at a time, 4096 total, max 96. A M C D E closed. B F frozen BGE-M3 laws top-3. Dev STARD 64 strict, ties C>D>E. PPL V2 48 each. Full 486 IDs.",
+  "stats": "Seed 7, paired group bootstrap 10000 within STARD capped gold count, CMMLU task and control template. Percentile 95% pointwise. Primary D-C,E-C STARD across 3 sizes, Bonferroni simultaneous intervals for 6. Secondary contrasts and differences across sizes descriptive. Distinct training seeds not pooled.",
+  "P1": "4B C/D JSON strict vs first complete object stopping constraint, same greedy max 256 both, dev first. Diagnostic first object separately. 4B 17 and 42 replicate M,C,P,D,E.",
+  "P2": "0.8B 5M and 74M V2 last plus 3000s SFT. 4B Mix STARD weight 8x, one original plus seven extra copies deterministically interleaved, all else fixed.",
+  "min_mib": {
+    "0.8B": [
+      12288,
+      34816,
+      10240
+    ],
+    "4B": [
+      18432,
+      30720,
+      15360
+    ],
+    "27B": [
+      47104,
+      54272,
+      38912
+    ]
+  }
+}

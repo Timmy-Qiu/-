@@ -1,0 +1,8 @@
+0.8B A B M C D E F 2 33 12 13 8 12 32
+4B A B M C D E F 45 48 63 63 64 66 45
+27B A B M C D E F 73 48 71 75 69 74 49
+4B C [63, 69, 66]
+4B D [64, 64, 63]
+4B E [66, 69, 64]
+closed 74 [83, 79, 84] delta 5.33 pp, paired percentile interval [-1.11, 11.78]
+upgraded 91 [93, 96, 96] delta 2.67 pp, paired percentile interval [-0.44, 6.22]

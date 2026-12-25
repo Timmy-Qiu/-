@@ -1,0 +1,11 @@
+{
+ "entry": "src/generate_fixed.py",
+ "embedding": "FixedEncoder",
+ "padding": "left",
+ "buckets": [64,128,256,512],
+ "embedding_batch": 8,
+ "generation_batch": 4,
+ "max_input": 4000,
+ "max_answer": 96,
+ "policy": "fill short buckets by repeating final member, discard filler outputs. Legacy comparators keep their historical retrieval manifests."
+}

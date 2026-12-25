@@ -1,0 +1,115 @@
+{
+  "4B_P_7": [
+    {
+      "limit": 147456,
+      "articles": 2132,
+      "laws": 765,
+      "full_articles": 2131,
+      "partial_last": true
+    },
+    {
+      "limit": 294912,
+      "articles": 4249,
+      "laws": 906,
+      "full_articles": 4248,
+      "partial_last": true
+    },
+    {
+      "limit": 442368,
+      "articles": 6392,
+      "laws": 954,
+      "full_articles": 6391,
+      "partial_last": true
+    },
+    {
+      "limit": 589824,
+      "articles": 8538,
+      "laws": 976,
+      "full_articles": 8537,
+      "partial_last": true
+    }
+  ],
+  "4B_dose_7": [
+    {
+      "limit": 65536,
+      "articles": 945,
+      "laws": 524,
+      "full_articles": 944,
+      "partial_last": true
+    },
+    {
+      "limit": 500000,
+      "articles": 7268,
+      "laws": 964,
+      "full_articles": 7267,
+      "partial_last": true
+    },
+    {
+      "limit": 2823015,
+      "articles": 40916,
+      "laws": 1042,
+      "full_articles": 40916,
+      "partial_last": false
+    }
+  ],
+  "4B_P_42": [
+    {
+      "limit": 147456,
+      "articles": 2186,
+      "laws": 771,
+      "full_articles": 2185,
+      "partial_last": true
+    },
+    {
+      "limit": 303104,
+      "articles": 4511,
+      "laws": 912,
+      "full_articles": 4510,
+      "partial_last": true
+    },
+    {
+      "limit": 450560,
+      "articles": 6683,
+      "laws": 959,
+      "full_articles": 6682,
+      "partial_last": true
+    },
+    {
+      "limit": 598016,
+      "articles": 8813,
+      "laws": 982,
+      "full_articles": 8812,
+      "partial_last": true
+    }
+  ],
+  "4B_P_2026": [
+    {
+      "limit": 147456,
+      "articles": 2123,
+      "laws": 743,
+      "full_articles": 2122,
+      "partial_last": true
+    },
+    {
+      "limit": 294912,
+      "articles": 4248,
+      "laws": 909,
+      "full_articles": 4247,
+      "partial_last": true
+    },
+    {
+      "limit": 442368,
+      "articles": 6395,
+      "laws": 957,
+      "full_articles": 6394,
+      "partial_last": true
+    },
+    {
+      "limit": 598016,
+      "articles": 8606,
+      "laws": 985,
+      "full_articles": 8605,
+      "partial_last": true
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "27B_A": {
+    "closed": 24.0,
+    "law": 22.0,
+    "oracle": 51.0,
+    "three": 34.0,
+    "upgraded": 37.0
+  },
+  "27B_nf4_clean_7_0.0001_16": {
+    "closed": 32.0,
+    "law": 31.0,
+    "oracle": 52.0,
+    "three": 34.0,
+    "upgraded": 37.0
+  },
+  "27B_nf4_direct_7_0.0001_16": {
+    "closed": 32.0,
+    "three": 34.0,
+    "upgraded": 38.0
+  },
+  "27B_nf4_safe_7_0.0001_16": {
+    "closed": 32.0,
+    "three": 33.0,
+    "upgraded": 35.0
+  },
+  "27B_nf4all_direct_7_5e-05_16": {
+    "closed": 31.0,
+    "three": 34.0,
+    "upgraded": 37.0
+  },
+  "4B_nf4_conditions_7_0.0001_16": {
+    "closed": 22.0,
+    "three": 33.0,
+    "upgraded": 34.0
+  },
+  "4B_nf4_contrast_7_0.0001_16": {
+    "choice_three": 8.0,
+    "choice_upgraded": 9.0,
+    "closed": 24.0,
+    "three": 35.0,
+    "upgraded": 38.0
+  },
+  "4B_nf4_direct_2026_0.0001_16": {
+    "closed": 23.0,
+    "three": 33.0,
+    "upgraded": 35.0
+  },
+  "4B_nf4_direct_42_0.0001_16": {
+    "closed": 23.0,
+    "three": 34.0,
+    "upgraded": 36.0
+  },
+  "4B_nf4_direct_7_0.0001_16": {
+    "choice_three": 25.0,
+    "choice_upgraded": 27.0,
+    "closed": 24.0,
+    "three": 33.0,
+    "upgraded": 35.0
+  },
+  "4B_nf4_direct_7_0.0002_16": {
+    "closed": 23.0,
+    "three": 34.0,
+    "upgraded": 37.0
+  },
+  "4B_nf4_direct_7_5e-05_16": {
+    "closed": 23.0,
+    "three": 33.0,
+    "upgraded": 33.0
+  },
+  "4B_nf4_injected_7_0.0001_16": {
+    "closed": 23.0,
+    "three": 34.0,
+    "upgraded": 36.0
+  },
+  "4B_nf4_light_7_0.0001_16": {
+    "closed": 24.0,
+    "three": 32.0,
+    "upgraded": 34.0
+  },
+  "4B_nf4_old_7_0.0001_16": {
+    "closed": 23.0,
+    "law": 23.0,
+    "oracle": 49.0,
+    "three": 35.0,
+    "upgraded": 37.0
+  },
+  "4B_nf4_real_7_0.0001_16": {
+    "closed": 23.0,
+    "three": 34.0,
+    "upgraded": 35.0
+  },
+  "4B_nf4_safe_2026_0.0001_16": {
+    "closed": 23.0,
+    "three": 34.0,
+    "upgraded": 34.0
+  },
+  "4B_nf4_safe_42_0.0001_16": {
+    "closed": 23.0,
+    "three": 32.0,
+    "upgraded": 34.0
+  },
+  "4B_nf4_safe_7_0.0001_16": {
+    "choice_three": 23.0,
+    "choice_upgraded": 22.0,
+    "closed": 24.0,
+    "three": 33.0,
+    "upgraded": 34.0
+  },
+  "4B_nf4_shuffle_7_0.0001_16": {
+    "closed": 24.0,
+    "three": 33.0,
+    "upgraded": 35.0
+  },
+  "4B_nf4qv_direct_7_0.0001_16": {
+    "closed": 24.0,
+    "three": 34.0,
+    "upgraded": 37.0
+  },
+  "4B_nf4qv_direct_7_0.0001_32": {
+    "closed": 24.0,
+    "three": 33.0,
+    "upgraded": 37.0
+  },
+  "4B_nf4qv_direct_7_0.0001_64": {
+    "closed": 24.0,
+    "three": 33.0,
+    "upgraded": 34.0
+  },
+  "A": {
+    "choice_three": 23.0,
+    "choice_upgraded": 24.0,
+    "closed": 12.0,
+    "law": 22.0,
+    "oracle": 47.0,
+    "three": 33.0,
+    "upgraded": 35.0
+  }
+}

@@ -1,0 +1,9 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+cd "$(dirname "$0")"
+export W="$PWD" HF_HUB_OFFLINE=1 WANDB_DISABLED=true HF_HUB_DISABLE_TELEMETRY=1 PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false
+export TMPDIR="$W/tmp" HF_HOME="$W/cache/hf" XDG_CACHE_HOME="$W/cache" TRITON_CACHE_DIR="$W/cache/triton" MPLCONFIGDIR="$W/cache/mpl" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2
+mkdir -p logs tmp data formal smoke cache review
+export CUDA_VISIBLE_DEVICES=''
+exec ../test1/.venv/bin/python -u src/"$1".py "${@:2}"

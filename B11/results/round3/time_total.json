@@ -1,0 +1,60 @@
+{
+  "chains": [
+    {
+      "seed": 7,
+      "arm": "C",
+      "seconds": 3601.361533944495,
+      "within": true
+    },
+    {
+      "seed": 7,
+      "arm": "D",
+      "seconds": 3608.0419120211154,
+      "within": true
+    },
+    {
+      "seed": 7,
+      "arm": "E",
+      "seconds": 3602.1650789952837,
+      "within": true
+    },
+    {
+      "seed": 42,
+      "arm": "C",
+      "seconds": 3600.5053843460046,
+      "within": true
+    },
+    {
+      "seed": 42,
+      "arm": "D",
+      "seconds": 3608.338408983778,
+      "within": true
+    },
+    {
+      "seed": 42,
+      "arm": "E",
+      "seconds": 3602.645172306802,
+      "within": true
+    },
+    {
+      "seed": 2026,
+      "arm": "C",
+      "seconds": 3601.403784068767,
+      "within": true
+    },
+    {
+      "seed": 2026,
+      "arm": "D",
+      "seconds": 3606.72701847367,
+      "within": true
+    },
+    {
+      "seed": 2026,
+      "arm": "E",
+      "seconds": 3600.845377577003,
+      "within": true
+    }
+  ],
+  "physical_training_s": 23367.127852676436,
+  "excluding": "validation, loading, indexing, downstream inference"
+}
